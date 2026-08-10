@@ -1,0 +1,13 @@
+.superpowers/
+_ppt_work/
+node_modules/
+.next/
+.vercel/
+dist/
+ladle-vision-guardian-site/.vinext/
+ladle-vision-guardian-site/.wrangler/
+ladle-vision-guardian-site/dist/
+ladle-vision-guardian-site/ladle-vision-guardian-site.tar.gz
+data/auth.json
+data/*.tmp
+*.log

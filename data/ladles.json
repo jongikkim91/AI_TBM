@@ -1,0 +1,30 @@
+[
+  {
+    "number": "07",
+    "location": "래들 정비구역",
+    "status": "경고",
+    "notes": "벽면 탈락 의심 / 하부 가스",
+    "lastCheck": "오늘 08:42"
+  },
+  {
+    "number": "03",
+    "location": "대기장",
+    "status": "주의",
+    "notes": "서측 고온부",
+    "lastCheck": "오늘 07:58"
+  },
+  {
+    "number": "01",
+    "location": "대기장",
+    "status": "정상",
+    "notes": "특이사항 없음",
+    "lastCheck": "어제 16:20"
+  },
+  {
+    "number": "10",
+    "location": "정밀점검장",
+    "status": "보류",
+    "notes": "벽면 균열 확인 필요",
+    "lastCheck": "어제 14:12"
+  }
+]
