@@ -16,5 +16,14 @@ test('version 1 remains unchanged while version 2 exposes AI fusion panels', asy
   assert.match(v2, /통합 안전판정/);
   assert.match(v2, /예시 분석/);
   assert.match(v2, /data-ai-fusion/);
+  assert.match(v2, /helmetSummary/);
+  assert.match(v2, /TBM_LAST_ANALYSIS/);
   assert.notEqual(v1, v2);
+});
+
+test('V2 has one formatter for live helmet results and API failures', async () => {
+  const v2 = await readFile(v2Url, 'utf8');
+  assert.match(v2, /function formatHelmetResult/);
+  assert.match(v2, /분석 실패/);
+  assert.match(v2, /확인 필요/);
 });

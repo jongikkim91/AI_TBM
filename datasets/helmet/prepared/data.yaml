@@ -1,0 +1,8 @@
+path: C:/Users/POSCOFUTUREM/Desktop/2026.07.31/project/datasets/helmet/prepared
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: helmet
+  1: no_helmet

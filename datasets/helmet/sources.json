@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/construction-ppe.zip",
+    "license": "AGPL-3.0",
+    "version": "1.0.0",
+    "downloadedAt": "2026-08-11T05:44:44.209532+00:00",
+    "archiveSha256": "bef8dcb599aa4e9d9f5e602cb6fa7143d3c84d7f6a0ff40463d7f2a4c2632ccc"
+  },
+  {
+    "url": "https://www.kaggle.com/datasets/archisman24/new-dataset/data",
+    "license": "CC BY 4.0",
+    "version": "roboflow-safety-helmet-detection-aasyc-v1",
+    "downloadedAt": "2026-08-12T05:25:52.657304+00:00",
+    "archiveSha256": "1a3542522eb1c4aac1223b6e995a7517c11a4f37ae9cb6f1af05213ccfe1280f"
+  }
+]

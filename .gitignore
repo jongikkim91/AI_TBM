@@ -11,3 +11,6 @@ ladle-vision-guardian-site/ladle-vision-guardian-site.tar.gz
 data/auth.json
 data/*.tmp
 *.log
+
+.vercel
+.env*
