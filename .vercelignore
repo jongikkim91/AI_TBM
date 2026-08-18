@@ -1,0 +1,15 @@
+datasets/
+runs/
+models/
+weights/
+.venv/
+__pycache__/
+tests/
+tools/
+backend/
+docs/
+*.zip
+*.pt
+*.pdf
+*.csv
+*.txt

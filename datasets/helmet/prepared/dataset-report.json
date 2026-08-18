@@ -1,0 +1,640 @@
+{
+  "classes": {
+    "0": "helmet",
+    "1": "no_helmet"
+  },
+  "seed": 42,
+  "acceptedImages": 1336,
+  "rejectedImages": 88,
+  "rejected": [
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image10.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image10.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image1125.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image1125.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image1406.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image1406.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image361.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image361.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image470.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image470.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image708.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image708.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\test\\image714.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\test\\image714.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1005.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1005.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image101.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image101.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image103.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image103.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1035.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1035.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1069.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1069.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image107.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image107.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1090.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1090.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image112.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image112.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image113.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image113.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image114.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image114.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1143.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1143.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1164.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1164.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1171.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1171.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1173.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1173.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1175.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1175.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image118.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image118.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image129.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image129.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image138.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image138.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image1388.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image1388.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image213.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image213.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image214.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image214.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image215.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image215.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image223.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image223.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image228.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image228.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image229.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image229.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image293.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image293.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image300.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image300.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image304.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image304.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image307.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image307.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image331.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image331.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image349.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image349.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image362.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image362.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image39.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image39.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image41.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image41.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image410.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image410.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image447.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image447.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image455.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image455.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image475.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image475.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image479.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image479.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image480.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image480.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image482.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image482.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image496.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image496.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image526.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image526.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image540.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image540.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image55.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image55.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image566.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image566.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image57.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image57.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image622.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image622.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image624.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image624.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image675.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image675.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image676.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image676.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image713.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image713.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image720.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image720.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image731.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image731.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image732.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image732.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image734.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image734.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image737.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image737.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image738.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image738.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image741.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image741.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image744.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image744.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image745.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image745.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image783.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image783.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image790.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image790.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image791.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image791.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image792.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image792.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image793.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image793.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image818.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image818.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image849.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image849.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image89.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image89.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image970.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image970.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image988.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image988.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\train\\image99.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\train\\image99.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image1375.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image1375.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image171.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image171.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image360.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image360.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image532.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image532.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image656.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image656.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image705.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image705.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image719.jpg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image719.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image74.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image74.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    },
+    {
+      "image": "datasets\\helmet\\raw\\dataset\\images\\val\\image981.jpeg",
+      "label": "datasets\\helmet\\raw\\dataset\\labels\\val\\image981.txt",
+      "reason": [
+        "no_valid_boxes"
+      ]
+    }
+  ],
+  "classCounts": {
+    "helmet": 1810,
+    "no_helmet": 530
+  },
+  "sourceCounts": {
+    "construction-ppe": 1328,
+    "manual": 8
+  },
+  "splits": {
+    "train": 935,
+    "val": 267,
+    "test": 134
+  }
+}

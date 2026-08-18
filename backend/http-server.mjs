@@ -34,7 +34,10 @@ function sessionCookie(token, maxAge = 900) {
 
 function safeFile(root, requestPath) {
   const decoded = decodeURIComponent(requestPath.split('?')[0]);
-  const relative = decoded === '/' ? 'aicctv웹페이지.html' : decoded.replace(/^\/+/, '');
+  // The default URL must serve the current integrated dashboard. The legacy
+  // aicctv page still exists for compatibility, but it contains the old fixed
+  // scan image flow and must not be used as the homepage.
+  const relative = decoded === '/' ? 'index.html' : decoded.replace(/^\/+/, '');
   const filePath = path.resolve(root, relative);
   return filePath.startsWith(path.resolve(root) + path.sep) ? filePath : null;
 }
